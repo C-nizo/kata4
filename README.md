@@ -17,7 +17,7 @@ Las dependencias están declaradas en `pom.xml`.
 
 1. Abre el proyecto como proyecto Maven en IntelliJ IDEA y selecciona el JDK 27.
 2. Deja que Maven cargue las dependencias.
-3. Ejecuta `src/main/java/software/ulpgc/katas/Main.java`.
+3. Ejecuta `src/main/java/software/ulpgc/katas/infrastructure/Main.java`.
 4. Con el servidor en marcha, accede a `http://127.0.0.1:8080/divisors/10`.
 
 También se puede compilar desde una terminal que tenga Maven instalado:
@@ -102,4 +102,4 @@ El historial permite consultar las tres implementaciones; la rama `master` conti
 
 ## Vídeo explicativo
 
-**Pendiente de grabación.** Se añadirá aquí el enlace al vídeo (duración máxima de 7 minutos) en un commit posterior.
+https://youtu.be/jvOlNDhTm9o
